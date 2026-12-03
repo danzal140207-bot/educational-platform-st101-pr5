@@ -1,0 +1,26 @@
+[
+  {
+    "id": "course-101",
+    "title": "Основы тестирования ПО",
+    "category": "Тестирование",
+    "duration_hours": 12,
+    "level": "Начальный",
+    "published": true
+  },
+  {
+    "id": "course-102",
+    "title": "Основы Python",
+    "category": "Программирование",
+    "duration_hours": 16,
+    "level": "Начальный",
+    "published": true
+  },
+  {
+    "id": "course-201",
+    "title": "Проектирование веб-сервисов",
+    "category": "Разработка",
+    "duration_hours": 20,
+    "level": "Средний",
+    "published": false
+  }
+]
